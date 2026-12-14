@@ -1,0 +1,49 @@
+{
+  "asset_id": "SIA-A044",
+  "common": {
+    "asset_id": "SIA-A044",
+    "er_number": null,
+    "title": "Solution Brief: AI for Insurance Claims",
+    "asset_type": "pdf",
+    "file_name": "Insurance claims AI - solution brief.pdf",
+    "location": "drives/AMER/Global CoE/Solution Briefs/Insurance claims AI - solution brief.pdf",
+    "local_path": "corpus/drives/AMER/Global CoE/Solution Briefs/Insurance claims AI - solution brief.pdf",
+    "owner": "global-coe@company.example",
+    "region": "Global",
+    "language": "en",
+    "created_date": "2025-03-03",
+    "updated_date": "2025-03-03",
+    "access_level": "public",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Financial Services > Insurance"
+    ],
+    "solution_area": [
+      "Agentic Workflows",
+      "Document Intelligence",
+      "Fraud Detection"
+    ],
+    "persona": [
+      "Head of Claims",
+      "COO"
+    ],
+    "asset_purpose": "Solution brief",
+    "customer": null,
+    "business_problem": "Claims teams spend most of their time collecting and re-keying information.",
+    "outcomes": [],
+    "technology": []
+  },
+  "asset_specific": {
+    "page_count": 1,
+    "scanned": false,
+    "language": "en"
+  }
+}

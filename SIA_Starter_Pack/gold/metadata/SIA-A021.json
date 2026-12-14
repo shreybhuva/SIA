@@ -1,0 +1,68 @@
+{
+  "asset_id": "SIA-A021",
+  "common": {
+    "asset_id": "SIA-A021",
+    "er_number": "ER-2150",
+    "title": "fs-mobile-app",
+    "asset_type": "repo",
+    "file_name": "fs-mobile-app",
+    "location": "https://github.example.com/accelerators/fs-mobile-app",
+    "local_path": "corpus/repos/fs-mobile-app",
+    "owner": "amer-presales@company.example",
+    "region": "AMER",
+    "language": "en",
+    "created_date": "2025-04-28",
+    "updated_date": "2025-08-19",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Telecom & Media > Broadband & Fiber"
+    ],
+    "solution_area": [
+      "Field Service",
+      "Mobile Apps"
+    ],
+    "persona": [
+      "CTO",
+      "Head of Operations"
+    ],
+    "asset_purpose": "Accelerator",
+    "customer": "Lumen Fiber Networks",
+    "business_problem": "Paper work orders and phone calls to dispatch",
+    "outcomes": [
+      "Repeat visits down from 18% to 11%",
+      "Jobs per technician per day from 4.1 to 5.0"
+    ],
+    "technology": [
+      "Flutter"
+    ]
+  },
+  "asset_specific": {
+    "languages": [
+      "Dart"
+    ],
+    "frameworks": [
+      "Flutter",
+      "provider",
+      "sqflite"
+    ],
+    "apis_called": [
+      "fieldops-api.lumenfiber.example/v2 (work orders, fault-code steps, van stock)"
+    ],
+    "databases": [
+      "SQLite on device (offline sync queue)"
+    ],
+    "has_readme": false,
+    "deployable": "Flutter mobile build",
+    "file_count": 11,
+    "lines_of_code": 274
+  }
+}

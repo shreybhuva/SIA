@@ -1,0 +1,52 @@
+{
+  "asset_id": "SIA-A023",
+  "common": {
+    "asset_id": "SIA-A023",
+    "er_number": "ER-1990",
+    "title": "Case Study: St. Brennan Health Cuts Registration Time by Two Thirds",
+    "asset_type": "pdf",
+    "file_name": "StBrennan_case_study.pdf",
+    "location": "drives/AMER/Marketing/Case Studies/Healthcare/StBrennan_case_study.pdf",
+    "local_path": "corpus/drives/AMER/Marketing/Case Studies/Healthcare/StBrennan_case_study.pdf",
+    "owner": "amer-presales@company.example",
+    "region": "AMER",
+    "language": "en",
+    "created_date": "2024-12-02",
+    "updated_date": "2024-12-02",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Healthcare & Life Sciences > Providers > Hospitals"
+    ],
+    "solution_area": [
+      "Document Intelligence"
+    ],
+    "persona": [
+      "CIO"
+    ],
+    "asset_purpose": "Case study",
+    "customer": "St. Brennan Health",
+    "business_problem": "25 minutes per patient registration",
+    "outcomes": [
+      "Registration time cut from 25 to 8 minutes",
+      "Denials from registration errors down 40%"
+    ],
+    "technology": [
+      "Python",
+      "Vertex AI"
+    ]
+  },
+  "asset_specific": {
+    "page_count": 2,
+    "scanned": false,
+    "language": "en"
+  }
+}

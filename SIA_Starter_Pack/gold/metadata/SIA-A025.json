@@ -1,0 +1,56 @@
+{
+  "asset_id": "SIA-A025",
+  "common": {
+    "asset_id": "SIA-A025",
+    "er_number": "ER-2088",
+    "title": "Case Study: Kestrel Logistics Raises OTIF to 94%",
+    "asset_type": "pdf",
+    "file_name": "Kestrel_CS.pdf",
+    "location": "drives/EMEA/Sales Enablement/Case Studies/Logistics/Kestrel_CS.pdf",
+    "local_path": "corpus/drives/EMEA/Sales Enablement/Case Studies/Logistics/Kestrel_CS.pdf",
+    "owner": "emea-presales@company.example",
+    "region": "EMEA",
+    "language": "en",
+    "created_date": "2025-01-20",
+    "updated_date": "2025-01-20",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Transportation & Logistics > Freight & Logistics"
+    ],
+    "solution_area": [
+      "Control Tower",
+      "Agentic Workflows"
+    ],
+    "persona": [
+      "Head of Supply Chain",
+      "COO"
+    ],
+    "asset_purpose": "Case study",
+    "customer": "Kestrel Logistics",
+    "business_problem": "Shipment visibility gaps across 60 carriers",
+    "outcomes": [
+      "OTIF improved from 87% to 94%",
+      "Exception handling time down 45%"
+    ],
+    "technology": [
+      "Kafka",
+      "Python",
+      "BigQuery",
+      "LLM APIs"
+    ]
+  },
+  "asset_specific": {
+    "page_count": 2,
+    "scanned": false,
+    "language": "en"
+  }
+}

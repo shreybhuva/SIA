@@ -1,0 +1,52 @@
+{
+  "asset_id": "SIA-A029",
+  "common": {
+    "asset_id": "SIA-A029",
+    "er_number": "ER-1805",
+    "title": "Case Study: Redrock Minerals Cuts Haul Truck Downtime by 26%",
+    "asset_type": "pdf",
+    "file_name": "Redrock_CS.pdf",
+    "location": "drives/APAC/Marketing/Case Studies/Redrock_CS.pdf",
+    "local_path": "corpus/drives/APAC/Marketing/Case Studies/Redrock_CS.pdf",
+    "owner": "apac-presales@company.example",
+    "region": "APAC",
+    "language": "en",
+    "created_date": "2023-12-14",
+    "updated_date": "2023-12-14",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Energy, Resources & Utilities > Mining & Metals"
+    ],
+    "solution_area": [
+      "Predictive Maintenance"
+    ],
+    "persona": [
+      "Head of Operations"
+    ],
+    "asset_purpose": "Case study",
+    "customer": "Redrock Minerals",
+    "business_problem": "Unplanned failures of 220-tonne haul trucks",
+    "outcomes": [
+      "Unplanned downtime down 26%",
+      "Component life extended by 12%"
+    ],
+    "technology": [
+      "Python",
+      "SAP"
+    ]
+  },
+  "asset_specific": {
+    "page_count": 2,
+    "scanned": false,
+    "language": "en"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "fleet-health-dashboard",
+  "version": "1.4.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "vite build" },
+  "dependencies": { "react": "^18.3.1", "react-dom": "^18.3.1", "recharts": "^2.12.7", "leaflet": "^1.9.4" },
+  "devDependencies": { "vite": "^5.4.0", "@vitejs/plugin-react": "^4.3.1" }
+}

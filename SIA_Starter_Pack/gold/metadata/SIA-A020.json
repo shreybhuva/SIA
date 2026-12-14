@@ -1,0 +1,54 @@
+{
+  "asset_id": "SIA-A020",
+  "common": {
+    "asset_id": "SIA-A020",
+    "er_number": "ER-2150",
+    "title": "Field Service Technician App — Lumen Fiber",
+    "asset_type": "deck",
+    "file_name": "Lumen field tech app.pptx",
+    "location": "drives/AMER/Shared/01_Pursuits/FY25/Telecom/Lumen Fiber/Pitch/Lumen field tech app.pptx",
+    "local_path": "corpus/drives/AMER/Shared/01_Pursuits/FY25/Telecom/Lumen Fiber/Pitch/Lumen field tech app.pptx",
+    "owner": "amer-presales@company.example",
+    "region": "AMER",
+    "language": "en",
+    "created_date": "2025-05-05",
+    "updated_date": "2025-06-11",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Telecom & Media > Broadband & Fiber"
+    ],
+    "solution_area": [
+      "Field Service",
+      "Mobile Apps"
+    ],
+    "persona": [
+      "Head of Operations"
+    ],
+    "asset_purpose": "Pitch",
+    "customer": "Lumen Fiber Networks",
+    "business_problem": "Paper work orders and phone calls to dispatch",
+    "outcomes": [
+      "Repeat visits down from 18% to 11%",
+      "Jobs per technician per day from 4.1 to 5.0"
+    ],
+    "technology": [
+      "Flutter",
+      "TypeScript"
+    ]
+  },
+  "asset_specific": {
+    "slide_count": 8,
+    "has_speaker_notes": true,
+    "version": "v1",
+    "language": "en"
+  }
+}

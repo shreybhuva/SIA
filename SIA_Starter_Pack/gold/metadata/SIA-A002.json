@@ -1,0 +1,60 @@
+{
+  "asset_id": "SIA-A002",
+  "common": {
+    "asset_id": "SIA-A002",
+    "er_number": "ER-2041",
+    "title": "Connected Vehicle Telematics — Pitch Deck (AMER edition)",
+    "asset_type": "deck",
+    "file_name": "Telematics_PdM_Deck_AMER_v2.pptx",
+    "location": "drives/AMER/Shared/01_Pursuits/FY25/Auto & Mobility/Telematics PdM/decks/Telematics_PdM_Deck_AMER_v2.pptx",
+    "local_path": "corpus/drives/AMER/Shared/01_Pursuits/FY25/Auto & Mobility/Telematics PdM/decks/Telematics_PdM_Deck_AMER_v2.pptx",
+    "owner": "amer-presales@company.example",
+    "region": "AMER",
+    "language": "en",
+    "created_date": "2025-05-12",
+    "updated_date": "2025-08-02",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": "SIA-A001",
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Manufacturing > Automotive > Connected Vehicles"
+    ],
+    "solution_area": [
+      "IoT Analytics",
+      "Predictive Maintenance"
+    ],
+    "persona": [
+      "CIO",
+      "Head of Operations"
+    ],
+    "asset_purpose": "Pitch",
+    "customer": "Confidential",
+    "business_problem": "Telemetry from 1.2 million connected vehicles landed in four siloed regional data stores",
+    "outcomes": [
+      "23% fewer roadside breakdowns in the 40,000-vehicle pilot fleet",
+      "EUR 14M annual warranty cost avoided (projected at full rollout)",
+      "Average fault detection lead time of 21 days before failure"
+    ],
+    "technology": [
+      "Kafka",
+      "Python",
+      "FastAPI",
+      "React",
+      "PostgreSQL",
+      "Vertex AI"
+    ]
+  },
+  "asset_specific": {
+    "slide_count": 10,
+    "has_speaker_notes": true,
+    "version": "v2",
+    "language": "en"
+  }
+}

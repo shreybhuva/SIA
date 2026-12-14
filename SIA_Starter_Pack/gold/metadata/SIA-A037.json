@@ -1,0 +1,48 @@
+{
+  "asset_id": "SIA-A037",
+  "common": {
+    "asset_id": "SIA-A037",
+    "er_number": null,
+    "title": "IoT Predictive Maintenance Reference Architecture",
+    "asset_type": "pdf",
+    "file_name": "IoT PdM Ref Arch.pdf",
+    "location": "drives/AMER/Global CoE/Architecture/Reference Architectures/IoT PdM Ref Arch.pdf",
+    "local_path": "corpus/drives/AMER/Global CoE/Architecture/Reference Architectures/IoT PdM Ref Arch.pdf",
+    "owner": "global-coe@company.example",
+    "region": "Global",
+    "language": "en",
+    "created_date": "2024-03-18",
+    "updated_date": "2024-03-18",
+    "access_level": "public",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Manufacturing"
+    ],
+    "solution_area": [
+      "Predictive Maintenance",
+      "IoT Analytics"
+    ],
+    "persona": [
+      "CTO",
+      "Head of Operations"
+    ],
+    "asset_purpose": "Reference architecture",
+    "customer": null,
+    "business_problem": "This architecture covers condition monitoring and failure prediction for industrial assets: production machines, vehicles, haul trucks, pumps and compressors.",
+    "outcomes": [],
+    "technology": []
+  },
+  "asset_specific": {
+    "page_count": 1,
+    "scanned": false,
+    "language": "en"
+  }
+}

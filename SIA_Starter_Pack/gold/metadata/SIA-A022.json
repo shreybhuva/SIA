@@ -1,0 +1,53 @@
+{
+  "asset_id": "SIA-A022",
+  "common": {
+    "asset_id": "SIA-A022",
+    "er_number": "ER-1990",
+    "title": "Patient Intake Automation — St. Brennan Health",
+    "asset_type": "deck",
+    "file_name": "St Brennan intake automation.pptx",
+    "location": "drives/AMER/Shared/01_Pursuits/FY24/Healthcare/St Brennan/St Brennan intake automation.pptx",
+    "local_path": "corpus/drives/AMER/Shared/01_Pursuits/FY24/Healthcare/St Brennan/St Brennan intake automation.pptx",
+    "owner": "amer-presales@company.example",
+    "region": "AMER",
+    "language": "en",
+    "created_date": "2024-04-09",
+    "updated_date": "2024-05-02",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Healthcare & Life Sciences > Providers > Hospitals"
+    ],
+    "solution_area": [
+      "Document Intelligence"
+    ],
+    "persona": [
+      "CIO"
+    ],
+    "asset_purpose": "Pitch",
+    "customer": "St. Brennan Health",
+    "business_problem": "25 minutes per patient registration",
+    "outcomes": [
+      "Registration time cut from 25 to 8 minutes",
+      "Denials from registration errors down 40%"
+    ],
+    "technology": [
+      "Python",
+      "Vertex AI"
+    ]
+  },
+  "asset_specific": {
+    "slide_count": 8,
+    "has_speaker_notes": true,
+    "version": "v1",
+    "language": "en"
+  }
+}

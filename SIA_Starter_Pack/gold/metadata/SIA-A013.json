@@ -1,0 +1,70 @@
+{
+  "asset_id": "SIA-A013",
+  "common": {
+    "asset_id": "SIA-A013",
+    "er_number": "ER-2105",
+    "title": "claims-triage-agent",
+    "asset_type": "repo",
+    "file_name": "claims-triage-agent",
+    "location": "https://github.example.com/accelerators/claims-triage-agent",
+    "local_path": "corpus/repos/claims-triage-agent",
+    "owner": "amer-presales@company.example",
+    "region": "AMER",
+    "language": "en",
+    "created_date": "2025-02-03",
+    "updated_date": "2025-11-05",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Financial Services > Insurance > P&C Insurance"
+    ],
+    "solution_area": [
+      "Agentic Workflows",
+      "Document Intelligence"
+    ],
+    "persona": [
+      "CTO",
+      "Head of Claims"
+    ],
+    "asset_purpose": "Accelerator",
+    "customer": "Brightwater Mutual",
+    "business_problem": "40,000 FNOL claims a month triaged by hand",
+    "outcomes": [
+      "Time to assign an adjuster cut from 3 days to 4 hours",
+      "35% of claims processed straight through",
+      "Adjuster handling time down 22%"
+    ],
+    "technology": [
+      "Python",
+      "LLM APIs",
+      "PostgreSQL"
+    ]
+  },
+  "asset_specific": {
+    "languages": [
+      "Python"
+    ],
+    "frameworks": [
+      "Pydantic",
+      "httpx"
+    ],
+    "apis_called": [
+      "LLM generate API"
+    ],
+    "databases": [
+      "PostgreSQL (policies table)"
+    ],
+    "has_readme": true,
+    "deployable": "Python package (no container)",
+    "file_count": 9,
+    "lines_of_code": 176
+  }
+}

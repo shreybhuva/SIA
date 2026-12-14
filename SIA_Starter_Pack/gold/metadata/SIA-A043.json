@@ -1,0 +1,51 @@
+{
+  "asset_id": "SIA-A043",
+  "common": {
+    "asset_id": "SIA-A043",
+    "er_number": null,
+    "title": "Data & AI Capabilities Overview",
+    "asset_type": "deck",
+    "file_name": "Data and AI capabilities.pptx",
+    "location": "drives/AMER/Global CoE/Capability Decks/Data and AI capabilities.pptx",
+    "local_path": "corpus/drives/AMER/Global CoE/Capability Decks/Data and AI capabilities.pptx",
+    "owner": "global-coe@company.example",
+    "region": "Global",
+    "language": "en",
+    "created_date": "2024-06-12",
+    "updated_date": "2024-06-12",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Cross-Industry"
+    ],
+    "solution_area": [
+      "Lakehouse",
+      "IoT Analytics",
+      "Predictive Maintenance",
+      "Forecasting"
+    ],
+    "persona": [
+      "CIO",
+      "CDO"
+    ],
+    "asset_purpose": "Capability overview",
+    "customer": null,
+    "business_problem": "Overview of data and AI capabilities for CIO and CDO audiences.",
+    "outcomes": [],
+    "technology": []
+  },
+  "asset_specific": {
+    "slide_count": 5,
+    "has_speaker_notes": true,
+    "version": "v1",
+    "language": "en"
+  }
+}

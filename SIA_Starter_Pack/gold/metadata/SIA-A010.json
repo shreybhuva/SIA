@@ -1,0 +1,58 @@
+{
+  "asset_id": "SIA-A010",
+  "common": {
+    "asset_id": "SIA-A010",
+    "er_number": "ER-2105",
+    "title": "Agentic Claims Triage — Brightwater Mutual",
+    "asset_type": "deck",
+    "file_name": "Agentic Claims Triage - Brightwater.pptx",
+    "location": "drives/AMER/Shared/01_Pursuits/FY25/Insurance/Brightwater Mutual/Pitch/Agentic Claims Triage - Brightwater.pptx",
+    "local_path": "corpus/drives/AMER/Shared/01_Pursuits/FY25/Insurance/Brightwater Mutual/Pitch/Agentic Claims Triage - Brightwater.pptx",
+    "owner": "amer-presales@company.example",
+    "region": "AMER",
+    "language": "en",
+    "created_date": "2025-01-15",
+    "updated_date": "2025-04-22",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Financial Services > Insurance > P&C Insurance"
+    ],
+    "solution_area": [
+      "Agentic Workflows",
+      "Document Intelligence"
+    ],
+    "persona": [
+      "Head of Claims",
+      "COO"
+    ],
+    "asset_purpose": "Pitch",
+    "customer": "Brightwater Mutual",
+    "business_problem": "40,000 FNOL claims a month triaged by hand",
+    "outcomes": [
+      "Time to assign an adjuster cut from 3 days to 4 hours",
+      "35% of claims processed straight through",
+      "Adjuster handling time down 22%"
+    ],
+    "technology": [
+      "Python",
+      "LLM APIs",
+      "PostgreSQL",
+      "FastAPI"
+    ]
+  },
+  "asset_specific": {
+    "slide_count": 9,
+    "has_speaker_notes": true,
+    "version": "v1",
+    "language": "en"
+  }
+}

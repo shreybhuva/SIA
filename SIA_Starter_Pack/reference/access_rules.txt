@@ -1,0 +1,4 @@
+access_level values:
+  public               - may be shared with customers and partners; visible to every user
+  internal             - visible to every employee (group all-employees)
+  client_confidential  - visible only to members of the groups in allowed_groups (and content-admins)

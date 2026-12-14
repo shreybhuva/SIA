@@ -1,0 +1,55 @@
+{
+  "asset_id": "SIA-A009",
+  "common": {
+    "asset_id": "SIA-A009",
+    "er_number": "ER-1877",
+    "title": "Case Study: Grafton Industrial Lifts OEE from 61% to 72%",
+    "asset_type": "pdf",
+    "file_name": "CS_Grafton_OEE.pdf",
+    "location": "drives/AMER/Marketing/Case Studies/Manufacturing/CS_Grafton_OEE.pdf",
+    "local_path": "corpus/drives/AMER/Marketing/Case Studies/Manufacturing/CS_Grafton_OEE.pdf",
+    "owner": "amer-presales@company.example",
+    "region": "AMER",
+    "language": "en",
+    "created_date": "2024-09-10",
+    "updated_date": "2024-09-10",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Manufacturing > Industrial Equipment > Smart Factory"
+    ],
+    "solution_area": [
+      "IoT Analytics"
+    ],
+    "persona": [
+      "Head of Operations",
+      "Plant Manager"
+    ],
+    "asset_purpose": "Case study",
+    "customer": "Grafton Industrial",
+    "business_problem": "Overall equipment effectiveness (OEE) stuck at 61% across four plants",
+    "outcomes": [
+      "OEE improved from 61% to 72% within two quarters",
+      "Unplanned downtime down 30%",
+      "Payback in 9 months"
+    ],
+    "technology": [
+      "Python",
+      "PostgreSQL",
+      "Kubernetes"
+    ]
+  },
+  "asset_specific": {
+    "page_count": 2,
+    "scanned": false,
+    "language": "en"
+  }
+}

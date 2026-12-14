@@ -1,0 +1,49 @@
+{
+  "asset_id": "SIA-A041",
+  "common": {
+    "asset_id": "SIA-A041",
+    "er_number": null,
+    "title": "Manufacturing AI Outlook 2025",
+    "asset_type": "pdf",
+    "file_name": "Manufacturing AI Outlook 2025.pdf",
+    "location": "drives/AMER/Global CoE/Thought Leadership/Manufacturing AI Outlook 2025.pdf",
+    "local_path": "corpus/drives/AMER/Global CoE/Thought Leadership/Manufacturing AI Outlook 2025.pdf",
+    "owner": "global-coe@company.example",
+    "region": "Global",
+    "language": "en",
+    "created_date": "2025-02-14",
+    "updated_date": "2025-02-14",
+    "access_level": "public",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Manufacturing"
+    ],
+    "solution_area": [
+      "Agentic Workflows",
+      "Predictive Maintenance",
+      "Computer Vision"
+    ],
+    "persona": [
+      "Head of Operations",
+      "CIO"
+    ],
+    "asset_purpose": "Point of view",
+    "customer": null,
+    "business_problem": "Manufacturers have moved from AI pilots to scaled deployment, and generative and agentic AI are now reaching the shop floor.",
+    "outcomes": [],
+    "technology": []
+  },
+  "asset_specific": {
+    "page_count": 2,
+    "scanned": false,
+    "language": "en"
+  }
+}

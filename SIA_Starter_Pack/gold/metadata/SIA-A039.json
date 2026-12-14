@@ -1,0 +1,48 @@
+{
+  "asset_id": "SIA-A039",
+  "common": {
+    "asset_id": "SIA-A039",
+    "er_number": null,
+    "title": "The Software-Defined Vehicle: Data Opportunities for Car Makers",
+    "asset_type": "pdf",
+    "file_name": "POV - Software Defined Vehicle.pdf",
+    "location": "drives/EMEA/Sales Enablement/Thought Leadership/2025/POV - Software Defined Vehicle.pdf",
+    "local_path": "corpus/drives/EMEA/Sales Enablement/Thought Leadership/2025/POV - Software Defined Vehicle.pdf",
+    "owner": "global-coe@company.example",
+    "region": "Global",
+    "language": "en",
+    "created_date": "2025-05-20",
+    "updated_date": "2025-05-20",
+    "access_level": "public",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Manufacturing > Automotive"
+    ],
+    "solution_area": [
+      "IoT Analytics",
+      "Copilots"
+    ],
+    "persona": [
+      "CIO",
+      "CTO"
+    ],
+    "asset_purpose": "Point of view",
+    "customer": null,
+    "business_problem": "OEMs are moving from hardware-defined to software-defined vehicles.",
+    "outcomes": [],
+    "technology": []
+  },
+  "asset_specific": {
+    "page_count": 2,
+    "scanned": false,
+    "language": "en"
+  }
+}

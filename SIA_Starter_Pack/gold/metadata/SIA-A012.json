@@ -1,0 +1,57 @@
+{
+  "asset_id": "SIA-A012",
+  "common": {
+    "asset_id": "SIA-A012",
+    "er_number": "ER-2105",
+    "title": "Case Study: Brightwater Mutual Assigns Claims in Hours, Not Days",
+    "asset_type": "pdf",
+    "file_name": "Brightwater_case_study.pdf",
+    "location": "drives/AMER/Marketing/Case Studies/Insurance/Brightwater_case_study.pdf",
+    "local_path": "corpus/drives/AMER/Marketing/Case Studies/Insurance/Brightwater_case_study.pdf",
+    "owner": "amer-presales@company.example",
+    "region": "AMER",
+    "language": "en",
+    "created_date": "2025-10-14",
+    "updated_date": "2025-10-14",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Financial Services > Insurance > P&C Insurance"
+    ],
+    "solution_area": [
+      "Agentic Workflows",
+      "Document Intelligence"
+    ],
+    "persona": [
+      "Head of Claims",
+      "COO"
+    ],
+    "asset_purpose": "Case study",
+    "customer": "Brightwater Mutual",
+    "business_problem": "40,000 FNOL claims a month triaged by hand",
+    "outcomes": [
+      "Time to assign an adjuster cut from 3 days to 4 hours",
+      "35% of claims processed straight through",
+      "Adjuster handling time down 22%"
+    ],
+    "technology": [
+      "Python",
+      "LLM APIs",
+      "PostgreSQL",
+      "FastAPI"
+    ]
+  },
+  "asset_specific": {
+    "page_count": 2,
+    "scanned": false,
+    "language": "en"
+  }
+}

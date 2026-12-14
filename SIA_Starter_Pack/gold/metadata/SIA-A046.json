@@ -1,0 +1,47 @@
+{
+  "asset_id": "SIA-A046",
+  "common": {
+    "asset_id": "SIA-A046",
+    "er_number": null,
+    "title": "Solution Brief: GenAI for Contact Centres",
+    "asset_type": "pdf",
+    "file_name": "Contact centre GenAI brief.pdf",
+    "location": "drives/INDIA/Presales/Library/Solution briefs/Contact centre GenAI brief.pdf",
+    "local_path": "corpus/drives/INDIA/Presales/Library/Solution briefs/Contact centre GenAI brief.pdf",
+    "owner": "global-coe@company.example",
+    "region": "Global",
+    "language": "en",
+    "created_date": "2025-05-14",
+    "updated_date": "2025-05-14",
+    "access_level": "public",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Cross-Industry"
+    ],
+    "solution_area": [
+      "Conversational AI",
+      "Contact Center"
+    ],
+    "persona": [
+      "Head of Customer Experience"
+    ],
+    "asset_purpose": "Solution brief",
+    "customer": null,
+    "business_problem": "Handle times are rising, quality assurance covers a tiny sample of calls, and many customers speak a mix of languages.",
+    "outcomes": [],
+    "technology": []
+  },
+  "asset_specific": {
+    "page_count": 1,
+    "scanned": false,
+    "language": "en"
+  }
+}

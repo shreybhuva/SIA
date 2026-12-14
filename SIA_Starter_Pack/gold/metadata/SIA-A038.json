@@ -1,0 +1,49 @@
+{
+  "asset_id": "SIA-A038",
+  "common": {
+    "asset_id": "SIA-A038",
+    "er_number": null,
+    "title": "Lakehouse Reference Architecture",
+    "asset_type": "pdf",
+    "file_name": "Lakehouse Ref Arch.pdf",
+    "location": "drives/AMER/Global CoE/Architecture/Reference Architectures/Lakehouse Ref Arch.pdf",
+    "local_path": "corpus/drives/AMER/Global CoE/Architecture/Reference Architectures/Lakehouse Ref Arch.pdf",
+    "owner": "global-coe@company.example",
+    "region": "Global",
+    "language": "en",
+    "created_date": "2024-07-01",
+    "updated_date": "2024-07-01",
+    "access_level": "public",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Cross-Industry"
+    ],
+    "solution_area": [
+      "Lakehouse",
+      "Cloud Migration",
+      "Data Governance"
+    ],
+    "persona": [
+      "CIO",
+      "CDO"
+    ],
+    "asset_purpose": "Reference architecture",
+    "customer": null,
+    "business_problem": "A reference for modern data platforms that combine data lake storage with warehouse performance and governance.",
+    "outcomes": [],
+    "technology": []
+  },
+  "asset_specific": {
+    "page_count": 1,
+    "scanned": false,
+    "language": "en"
+  }
+}

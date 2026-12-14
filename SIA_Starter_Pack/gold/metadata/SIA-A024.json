@@ -1,0 +1,57 @@
+{
+  "asset_id": "SIA-A024",
+  "common": {
+    "asset_id": "SIA-A024",
+    "er_number": "ER-2088",
+    "title": "Supply Chain Control Tower — Kestrel Logistics",
+    "asset_type": "deck",
+    "file_name": "Kestrel control tower pitch.pptx",
+    "location": "drives/EMEA/Sales Enablement/Industries/Transport & Logistics/Kestrel/2024/Kestrel control tower pitch.pptx",
+    "local_path": "corpus/drives/EMEA/Sales Enablement/Industries/Transport & Logistics/Kestrel/2024/Kestrel control tower pitch.pptx",
+    "owner": "emea-presales@company.example",
+    "region": "EMEA",
+    "language": "en",
+    "created_date": "2024-05-06",
+    "updated_date": "2024-06-14",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Transportation & Logistics > Freight & Logistics"
+    ],
+    "solution_area": [
+      "Control Tower",
+      "Agentic Workflows"
+    ],
+    "persona": [
+      "Head of Supply Chain",
+      "COO"
+    ],
+    "asset_purpose": "Pitch",
+    "customer": "Kestrel Logistics",
+    "business_problem": "Shipment visibility gaps across 60 carriers",
+    "outcomes": [
+      "OTIF improved from 87% to 94%",
+      "Exception handling time down 45%"
+    ],
+    "technology": [
+      "Kafka",
+      "Python",
+      "BigQuery",
+      "LLM APIs"
+    ]
+  },
+  "asset_specific": {
+    "slide_count": 8,
+    "has_speaker_notes": true,
+    "version": "v1",
+    "language": "en"
+  }
+}

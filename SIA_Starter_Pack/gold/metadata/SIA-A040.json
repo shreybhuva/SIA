@@ -1,0 +1,48 @@
+{
+  "asset_id": "SIA-A040",
+  "common": {
+    "asset_id": "SIA-A040",
+    "er_number": null,
+    "title": "Manufacturing AI Outlook 2023",
+    "asset_type": "pdf",
+    "file_name": "Manufacturing AI Outlook 2023.pdf",
+    "location": "drives/AMER/Global CoE/Thought Leadership/archive/Manufacturing AI Outlook 2023.pdf",
+    "local_path": "corpus/drives/AMER/Global CoE/Thought Leadership/archive/Manufacturing AI Outlook 2023.pdf",
+    "owner": "global-coe@company.example",
+    "region": "Global",
+    "language": "en",
+    "created_date": "2023-01-30",
+    "updated_date": "2023-01-30",
+    "access_level": "public",
+    "allowed_groups": [],
+    "status": "superseded",
+    "superseded_by": "SIA-A041",
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Manufacturing"
+    ],
+    "solution_area": [
+      "Predictive Maintenance",
+      "Computer Vision"
+    ],
+    "persona": [
+      "Head of Operations",
+      "CIO"
+    ],
+    "asset_purpose": "Point of view",
+    "customer": null,
+    "business_problem": "AI in manufacturing remains concentrated in pilots.",
+    "outcomes": [],
+    "technology": []
+  },
+  "asset_specific": {
+    "page_count": 2,
+    "scanned": false,
+    "language": "en"
+  }
+}

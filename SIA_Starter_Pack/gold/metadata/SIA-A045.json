@@ -1,0 +1,48 @@
+{
+  "asset_id": "SIA-A045",
+  "common": {
+    "asset_id": "SIA-A045",
+    "er_number": null,
+    "title": "Solution Brief: Predictive Maintenance",
+    "asset_type": "pdf",
+    "file_name": "Predictive maintenance - solution brief.pdf",
+    "location": "drives/AMER/Global CoE/Solution Briefs/Predictive maintenance - solution brief.pdf",
+    "local_path": "corpus/drives/AMER/Global CoE/Solution Briefs/Predictive maintenance - solution brief.pdf",
+    "owner": "global-coe@company.example",
+    "region": "Global",
+    "language": "en",
+    "created_date": "2024-10-07",
+    "updated_date": "2024-10-07",
+    "access_level": "public",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Manufacturing",
+      "Energy, Resources & Utilities"
+    ],
+    "solution_area": [
+      "Predictive Maintenance"
+    ],
+    "persona": [
+      "Head of Operations",
+      "CTO"
+    ],
+    "asset_purpose": "Solution brief",
+    "customer": null,
+    "business_problem": "Unplanned downtime of critical assets is expensive, while fixed-interval maintenance replaces parts that still have life left.",
+    "outcomes": [],
+    "technology": []
+  },
+  "asset_specific": {
+    "page_count": 1,
+    "scanned": false,
+    "language": "en"
+  }
+}

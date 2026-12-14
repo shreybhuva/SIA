@@ -1,0 +1,52 @@
+{
+  "asset_id": "SIA-A019",
+  "common": {
+    "asset_id": "SIA-A019",
+    "er_number": "ER-1720",
+    "title": "Case Study: Harvest Lane Grocers Cuts Fresh Waste by 31%",
+    "asset_type": "pdf",
+    "file_name": "scan_0042.pdf",
+    "location": "drives/AMER/Marketing/Case Studies/Retail/scanned/scan_0042.pdf",
+    "local_path": "corpus/drives/AMER/Marketing/Case Studies/Retail/scanned/scan_0042.pdf",
+    "owner": "amer-presales@company.example",
+    "region": "AMER",
+    "language": "en",
+    "created_date": "2023-12-01",
+    "updated_date": "2023-12-01",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Retail & CPG > Grocery"
+    ],
+    "solution_area": [
+      "Forecasting"
+    ],
+    "persona": [
+      "Head of Supply Chain"
+    ],
+    "asset_purpose": "Case study",
+    "customer": "Harvest Lane Grocers",
+    "business_problem": "Fresh food waste at 9% of sales",
+    "outcomes": [
+      "Fresh waste down 31%",
+      "On-shelf availability up 3.2 points"
+    ],
+    "technology": [
+      "Python",
+      "BigQuery"
+    ]
+  },
+  "asset_specific": {
+    "page_count": 1,
+    "scanned": true,
+    "language": "en"
+  }
+}

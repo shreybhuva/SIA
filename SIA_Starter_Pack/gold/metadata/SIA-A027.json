@@ -1,0 +1,54 @@
+{
+  "asset_id": "SIA-A027",
+  "common": {
+    "asset_id": "SIA-A027",
+    "er_number": "ER-2172",
+    "title": "Case Study: Sora Mobility Predicts Battery Health Within 3%",
+    "asset_type": "pdf",
+    "file_name": "Sora_CS_battery.pdf",
+    "location": "drives/APAC/Marketing/Case Studies/Sora_CS_battery.pdf",
+    "local_path": "corpus/drives/APAC/Marketing/Case Studies/Sora_CS_battery.pdf",
+    "owner": "apac-presales@company.example",
+    "region": "APAC",
+    "language": "en",
+    "created_date": "2025-11-12",
+    "updated_date": "2025-11-12",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Manufacturing > Automotive > Electric Vehicles"
+    ],
+    "solution_area": [
+      "Predictive Maintenance",
+      "IoT Analytics"
+    ],
+    "persona": [
+      "CTO"
+    ],
+    "asset_purpose": "Case study",
+    "customer": "Sora Mobility",
+    "business_problem": "Battery degradation drove rising warranty reserves",
+    "outcomes": [
+      "State-of-health prediction error below 3%",
+      "Warranty reserve reduced by 11%"
+    ],
+    "technology": [
+      "Python",
+      "Spark",
+      "Vertex AI"
+    ]
+  },
+  "asset_specific": {
+    "page_count": 2,
+    "scanned": false,
+    "language": "en"
+  }
+}

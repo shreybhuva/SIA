@@ -1,0 +1,55 @@
+{
+  "asset_id": "SIA-A034",
+  "common": {
+    "asset_id": "SIA-A034",
+    "er_number": "ER-1930",
+    "title": "Hadoop to Lakehouse Migration — Pinecrest Life",
+    "asset_type": "deck",
+    "file_name": "Pinecrest migration deck.pptx",
+    "location": "drives/AMER/Shared/01_Pursuits/FY23/Insurance/Pinecrest/Pinecrest migration deck.pptx",
+    "local_path": "corpus/drives/AMER/Shared/01_Pursuits/FY23/Insurance/Pinecrest/Pinecrest migration deck.pptx",
+    "owner": "amer-presales@company.example",
+    "region": "AMER",
+    "language": "en",
+    "created_date": "2023-01-16",
+    "updated_date": "2023-02-08",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Financial Services > Insurance > Life Insurance"
+    ],
+    "solution_area": [
+      "Cloud Migration",
+      "Lakehouse"
+    ],
+    "persona": [
+      "CIO"
+    ],
+    "asset_purpose": "Pitch",
+    "customer": "Pinecrest Life",
+    "business_problem": "On-premise Hadoop cluster at end of support",
+    "outcomes": [
+      "Infrastructure cost down 38%",
+      "Month-end close from 9 to 4 days"
+    ],
+    "technology": [
+      "Spark",
+      "BigQuery",
+      "Python"
+    ]
+  },
+  "asset_specific": {
+    "slide_count": 8,
+    "has_speaker_notes": true,
+    "version": "v1",
+    "language": "en"
+  }
+}

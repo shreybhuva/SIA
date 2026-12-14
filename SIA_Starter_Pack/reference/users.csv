@@ -1,0 +1,8 @@
+user_id,name,email,region,role,groups
+U01,Priya Raman,priya.raman@company.example,AMER,"Account Executive, AMER",all-employees;sales-amer
+U02,Lukas Brandt,lukas.brandt@company.example,EMEA,"Client Partner, EMEA Manufacturing",all-employees;sales-emea
+U03,Mei Tanaka,mei.tanaka@company.example,APAC,"Account Executive, APAC",all-employees;sales-apac
+U04,Arjun Mehta,arjun.mehta@company.example,India,"Presales Lead, India",all-employees;sales-india
+U05,Daniel Koh,daniel.koh@company.example,APAC,"BFSI Client Partner, APAC",all-employees;sales-apac;deal-team-ER-2210
+U06,Content Manager,content.ops@company.example,Global,Content Manager,all-employees;content-admins
+U07,Sarah Okafor,sarah.okafor@company.example,AMER,"Client Partner, AMER Automotive",all-employees;sales-amer;deal-team-ER-2318

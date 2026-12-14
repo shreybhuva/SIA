@@ -1,0 +1,55 @@
+{
+  "asset_id": "SIA-A031",
+  "common": {
+    "asset_id": "SIA-A031",
+    "er_number": "ER-2230",
+    "title": "Case Study: Vistara Mobile Cuts Handle Time by 18%",
+    "asset_type": "pdf",
+    "file_name": "Vistara_case_study.pdf",
+    "location": "drives/INDIA/Presales/Case studies/Vistara_case_study.pdf",
+    "local_path": "corpus/drives/INDIA/Presales/Case studies/Vistara_case_study.pdf",
+    "owner": "india-presales@company.example",
+    "region": "India",
+    "language": "en",
+    "created_date": "2025-11-20",
+    "updated_date": "2025-11-20",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Telecom & Media > Mobile"
+    ],
+    "solution_area": [
+      "Conversational AI",
+      "Contact Center"
+    ],
+    "persona": [
+      "Head of Customer Experience"
+    ],
+    "asset_purpose": "Case study",
+    "customer": "Vistara Mobile",
+    "business_problem": "2.4 million support calls a month",
+    "outcomes": [
+      "Average handle time down 18%",
+      "Churn among callers down 9%",
+      "QA coverage from 2% to 100% of calls"
+    ],
+    "technology": [
+      "Python",
+      "LLM APIs",
+      "Vertex AI"
+    ]
+  },
+  "asset_specific": {
+    "page_count": 2,
+    "scanned": false,
+    "language": "en"
+  }
+}

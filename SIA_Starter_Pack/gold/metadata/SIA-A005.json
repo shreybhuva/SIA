@@ -1,0 +1,60 @@
+{
+  "asset_id": "SIA-A005",
+  "common": {
+    "asset_id": "SIA-A005",
+    "er_number": "ER-2041",
+    "title": "Connected Vehicle Analytics — Pitch Deck v1",
+    "asset_type": "deck",
+    "file_name": "CV Analytics pitch v1.pptx",
+    "location": "drives/EMEA/Sales Enablement/z_archive/2023/Manufacturing/ER-2041 early pitch/CV Analytics pitch v1.pptx",
+    "local_path": "corpus/drives/EMEA/Sales Enablement/z_archive/2023/Manufacturing/ER-2041 early pitch/CV Analytics pitch v1.pptx",
+    "owner": "emea-presales@company.example",
+    "region": "EMEA",
+    "language": "en",
+    "created_date": "2023-10-02",
+    "updated_date": "2023-11-15",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "superseded",
+    "superseded_by": "SIA-A001",
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Manufacturing > Automotive > Connected Vehicles"
+    ],
+    "solution_area": [
+      "IoT Analytics",
+      "Predictive Maintenance"
+    ],
+    "persona": [
+      "CIO",
+      "Head of Operations"
+    ],
+    "asset_purpose": "Pitch",
+    "customer": "Confidential",
+    "business_problem": "Telemetry from 1.2 million connected vehicles landed in four siloed regional data stores",
+    "outcomes": [
+      "23% fewer roadside breakdowns in the 40,000-vehicle pilot fleet",
+      "EUR 14M annual warranty cost avoided (projected at full rollout)",
+      "Average fault detection lead time of 21 days before failure"
+    ],
+    "technology": [
+      "Kafka",
+      "Python",
+      "FastAPI",
+      "React",
+      "PostgreSQL",
+      "Vertex AI"
+    ]
+  },
+  "asset_specific": {
+    "slide_count": 5,
+    "has_speaker_notes": true,
+    "version": "v1",
+    "language": "en"
+  }
+}

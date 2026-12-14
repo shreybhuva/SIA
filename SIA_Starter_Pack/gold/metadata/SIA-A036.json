@@ -1,0 +1,47 @@
+{
+  "asset_id": "SIA-A036",
+  "common": {
+    "asset_id": "SIA-A036",
+    "er_number": null,
+    "title": "Agentic AI Reference Architecture",
+    "asset_type": "pdf",
+    "file_name": "Agentic AI Reference Architecture.pdf",
+    "location": "drives/AMER/Global CoE/Architecture/Reference Architectures/Agentic AI Reference Architecture.pdf",
+    "local_path": "corpus/drives/AMER/Global CoE/Architecture/Reference Architectures/Agentic AI Reference Architecture.pdf",
+    "owner": "global-coe@company.example",
+    "region": "Global",
+    "language": "en",
+    "created_date": "2025-02-10",
+    "updated_date": "2025-06-01",
+    "access_level": "public",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Cross-Industry"
+    ],
+    "solution_area": [
+      "Agentic Workflows"
+    ],
+    "persona": [
+      "CTO",
+      "CIO"
+    ],
+    "asset_purpose": "Reference architecture",
+    "customer": null,
+    "business_problem": "This reference architecture describes how we build agentic AI systems that automate multi-step business processes while keeping people in control of consequential decisions.",
+    "outcomes": [],
+    "technology": []
+  },
+  "asset_specific": {
+    "page_count": 1,
+    "scanned": false,
+    "language": "en"
+  }
+}

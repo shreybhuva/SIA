@@ -1,0 +1,54 @@
+{
+  "asset_id": "SIA-A035",
+  "common": {
+    "asset_id": "SIA-A035",
+    "er_number": "ER-1930",
+    "title": "Case Study: Pinecrest Life Retires Hadoop Two Months Early",
+    "asset_type": "pdf",
+    "file_name": "Pinecrest_CS.pdf",
+    "location": "drives/AMER/Marketing/Case Studies/Insurance/Pinecrest_CS.pdf",
+    "local_path": "corpus/drives/AMER/Marketing/Case Studies/Insurance/Pinecrest_CS.pdf",
+    "owner": "amer-presales@company.example",
+    "region": "AMER",
+    "language": "en",
+    "created_date": "2023-12-05",
+    "updated_date": "2023-12-05",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Financial Services > Insurance > Life Insurance"
+    ],
+    "solution_area": [
+      "Cloud Migration",
+      "Lakehouse"
+    ],
+    "persona": [
+      "CIO"
+    ],
+    "asset_purpose": "Case study",
+    "customer": "Pinecrest Life",
+    "business_problem": "On-premise Hadoop cluster at end of support",
+    "outcomes": [
+      "Infrastructure cost down 38%",
+      "Month-end close from 9 to 4 days"
+    ],
+    "technology": [
+      "Spark",
+      "BigQuery",
+      "Python"
+    ]
+  },
+  "asset_specific": {
+    "page_count": 2,
+    "scanned": false,
+    "language": "en"
+  }
+}

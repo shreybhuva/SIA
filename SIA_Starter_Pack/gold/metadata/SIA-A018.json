@@ -1,0 +1,53 @@
+{
+  "asset_id": "SIA-A018",
+  "common": {
+    "asset_id": "SIA-A018",
+    "er_number": "ER-1720",
+    "title": "Demand Forecasting for Fresh Food — Harvest Lane",
+    "asset_type": "deck",
+    "file_name": "HarvestLane_forecasting.pptx",
+    "location": "drives/AMER/Shared/01_Pursuits/FY23/Retail/Harvest Lane/HarvestLane_forecasting.pptx",
+    "local_path": "corpus/drives/AMER/Shared/01_Pursuits/FY23/Retail/Harvest Lane/HarvestLane_forecasting.pptx",
+    "owner": "amer-presales@company.example",
+    "region": "AMER",
+    "language": "en",
+    "created_date": "2023-03-14",
+    "updated_date": "2023-04-02",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Retail & CPG > Grocery"
+    ],
+    "solution_area": [
+      "Forecasting"
+    ],
+    "persona": [
+      "Head of Supply Chain"
+    ],
+    "asset_purpose": "Pitch",
+    "customer": "Harvest Lane Grocers",
+    "business_problem": "Fresh food waste at 9% of sales",
+    "outcomes": [
+      "Fresh waste down 31%",
+      "On-shelf availability up 3.2 points"
+    ],
+    "technology": [
+      "Python",
+      "BigQuery"
+    ]
+  },
+  "asset_specific": {
+    "slide_count": 8,
+    "has_speaker_notes": true,
+    "version": "v1",
+    "language": "en"
+  }
+}

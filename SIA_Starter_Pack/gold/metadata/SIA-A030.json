@@ -1,0 +1,56 @@
+{
+  "asset_id": "SIA-A030",
+  "common": {
+    "asset_id": "SIA-A030",
+    "er_number": "ER-2230",
+    "title": "GenAI Agent Assist — Vistara Mobile",
+    "asset_type": "deck",
+    "file_name": "Vistara agent assist.pptx",
+    "location": "drives/INDIA/Presales/Telecom/Vistara/2025/Vistara agent assist.pptx",
+    "local_path": "corpus/drives/INDIA/Presales/Telecom/Vistara/2025/Vistara agent assist.pptx",
+    "owner": "india-presales@company.example",
+    "region": "India",
+    "language": "en",
+    "created_date": "2025-03-10",
+    "updated_date": "2025-04-18",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Telecom & Media > Mobile"
+    ],
+    "solution_area": [
+      "Conversational AI",
+      "Contact Center"
+    ],
+    "persona": [
+      "Head of Customer Experience"
+    ],
+    "asset_purpose": "Pitch",
+    "customer": "Vistara Mobile",
+    "business_problem": "2.4 million support calls a month",
+    "outcomes": [
+      "Average handle time down 18%",
+      "Churn among callers down 9%",
+      "QA coverage from 2% to 100% of calls"
+    ],
+    "technology": [
+      "Python",
+      "LLM APIs",
+      "Vertex AI"
+    ]
+  },
+  "asset_specific": {
+    "slide_count": 8,
+    "has_speaker_notes": true,
+    "version": "v1",
+    "language": "en"
+  }
+}

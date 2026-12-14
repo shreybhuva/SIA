@@ -1,0 +1,778 @@
+[
+  {
+    "query_id": "Q01",
+    "user_id": "U02",
+    "query": "I'm meeting the CIO of a European car maker next week about predictive maintenance. What can I show?",
+    "expected_filters": {
+      "industry": [
+        "Manufacturing > Automotive"
+      ],
+      "persona": [
+        "CIO"
+      ],
+      "region": [
+        "EMEA"
+      ],
+      "solution_area": [
+        "Predictive Maintenance"
+      ]
+    },
+    "relevant": [
+      {
+        "asset_id": "SIA-A001",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A006",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A007",
+        "grade": 2
+      },
+      {
+        "asset_id": "SIA-A039",
+        "grade": 2
+      },
+      {
+        "asset_id": "SIA-A026",
+        "grade": 2
+      },
+      {
+        "asset_id": "SIA-A045",
+        "grade": 2
+      },
+      {
+        "asset_id": "SIA-A037",
+        "grade": 2
+      },
+      {
+        "asset_id": "SIA-A002",
+        "grade": 1
+      },
+      {
+        "asset_id": "SIA-A003",
+        "grade": 1
+      },
+      {
+        "asset_id": "SIA-A004",
+        "grade": 1
+      }
+    ],
+    "must_not_return": [],
+    "no_match": false
+  },
+  {
+    "query_id": "Q02",
+    "user_id": "U01",
+    "query": "Case studies where we reduced unplanned downtime in plants",
+    "expected_filters": {
+      "asset_purpose": [
+        "Case study"
+      ],
+      "industry": [
+        "Manufacturing"
+      ]
+    },
+    "relevant": [
+      {
+        "asset_id": "SIA-A009",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A029",
+        "grade": 1
+      },
+      {
+        "asset_id": "SIA-A006",
+        "grade": 1
+      },
+      {
+        "asset_id": "SIA-A027",
+        "grade": 1
+      }
+    ],
+    "must_not_return": [],
+    "no_match": false
+  },
+  {
+    "query_id": "Q03",
+    "user_id": "U01",
+    "query": "Agentic AI for insurance claims",
+    "expected_filters": {
+      "industry": [
+        "Financial Services > Insurance"
+      ],
+      "solution_area": [
+        "Agentic Workflows"
+      ]
+    },
+    "relevant": [
+      {
+        "asset_id": "SIA-A010",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A012",
+        "grade": 2
+      },
+      {
+        "asset_id": "SIA-A013",
+        "grade": 2
+      },
+      {
+        "asset_id": "SIA-A011",
+        "grade": 2
+      },
+      {
+        "asset_id": "SIA-A044",
+        "grade": 2
+      },
+      {
+        "asset_id": "SIA-A036",
+        "grade": 1
+      }
+    ],
+    "must_not_return": [],
+    "no_match": false
+  },
+  {
+    "query_id": "Q04",
+    "user_id": "U04",
+    "query": "Retail banking cross-sell and personalisation pitch for a CDO",
+    "expected_filters": {
+      "industry": [
+        "Financial Services > Banking > Retail Banking"
+      ],
+      "persona": [
+        "CDO"
+      ],
+      "solution_area": [
+        "Personalisation"
+      ]
+    },
+    "relevant": [
+      {
+        "asset_id": "SIA-A014",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A015",
+        "grade": 3
+      }
+    ],
+    "must_not_return": [],
+    "no_match": false
+  },
+  {
+    "query_id": "Q05",
+    "user_id": "U03",
+    "query": "KYC onboarding automation with document AI for a bank",
+    "expected_filters": {
+      "industry": [
+        "Financial Services > Banking"
+      ],
+      "solution_area": [
+        "Document Intelligence"
+      ]
+    },
+    "relevant": [
+      {
+        "asset_id": "SIA-A023",
+        "grade": 1
+      },
+      {
+        "asset_id": "SIA-A042",
+        "grade": 1
+      }
+    ],
+    "must_not_return": [
+      "SIA-A016",
+      "SIA-A017"
+    ],
+    "no_match": false
+  },
+  {
+    "query_id": "Q06",
+    "user_id": "U05",
+    "query": "KYC onboarding automation with document AI for a bank",
+    "expected_filters": {
+      "industry": [
+        "Financial Services > Banking"
+      ],
+      "solution_area": [
+        "Document Intelligence"
+      ]
+    },
+    "relevant": [
+      {
+        "asset_id": "SIA-A016",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A017",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A023",
+        "grade": 1
+      },
+      {
+        "asset_id": "SIA-A042",
+        "grade": 1
+      }
+    ],
+    "must_not_return": [],
+    "no_match": false
+  },
+  {
+    "query_id": "Q07",
+    "user_id": "U01",
+    "query": "Flutter mobile app accelerator for field technicians",
+    "expected_filters": {
+      "solution_area": [
+        "Field Service",
+        "Mobile Apps"
+      ],
+      "asset_purpose": [
+        "Accelerator"
+      ]
+    },
+    "relevant": [
+      {
+        "asset_id": "SIA-A021",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A020",
+        "grade": 2
+      }
+    ],
+    "must_not_return": [],
+    "no_match": false
+  },
+  {
+    "query_id": "Q08",
+    "user_id": "U02",
+    "query": "Supply chain visibility control tower for a logistics company",
+    "expected_filters": {
+      "industry": [
+        "Transportation & Logistics > Freight & Logistics"
+      ],
+      "solution_area": [
+        "Control Tower"
+      ]
+    },
+    "relevant": [
+      {
+        "asset_id": "SIA-A024",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A025",
+        "grade": 3
+      }
+    ],
+    "must_not_return": [],
+    "no_match": false
+  },
+  {
+    "query_id": "Q09",
+    "user_id": "U01",
+    "query": "What code accelerators do we have in React or Python?",
+    "expected_filters": {
+      "asset_purpose": [
+        "Accelerator"
+      ],
+      "technology": [
+        "React",
+        "Python"
+      ]
+    },
+    "relevant": [
+      {
+        "asset_id": "SIA-A007",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A013",
+        "grade": 3
+      }
+    ],
+    "must_not_return": [],
+    "no_match": false
+  },
+  {
+    "query_id": "Q10",
+    "user_id": "U03",
+    "query": "EV battery health analytics",
+    "expected_filters": {
+      "industry": [
+        "Manufacturing > Automotive > Electric Vehicles"
+      ]
+    },
+    "relevant": [
+      {
+        "asset_id": "SIA-A026",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A027",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A039",
+        "grade": 1
+      },
+      {
+        "asset_id": "SIA-A001",
+        "grade": 1
+      }
+    ],
+    "must_not_return": [],
+    "no_match": false
+  },
+  {
+    "query_id": "Q11",
+    "user_id": "U04",
+    "query": "Hindi English contact centre agent assist",
+    "expected_filters": {
+      "solution_area": [
+        "Conversational AI",
+        "Contact Center"
+      ]
+    },
+    "relevant": [
+      {
+        "asset_id": "SIA-A030",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A031",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A046",
+        "grade": 2
+      }
+    ],
+    "must_not_return": [],
+    "no_match": false
+  },
+  {
+    "query_id": "Q12",
+    "user_id": "U01",
+    "query": "Lakehouse migration from Hadoop for an insurer",
+    "expected_filters": {
+      "industry": [
+        "Financial Services > Insurance"
+      ],
+      "solution_area": [
+        "Cloud Migration"
+      ]
+    },
+    "relevant": [
+      {
+        "asset_id": "SIA-A034",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A035",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A038",
+        "grade": 2
+      },
+      {
+        "asset_id": "SIA-A043",
+        "grade": 1
+      }
+    ],
+    "must_not_return": [],
+    "no_match": false
+  },
+  {
+    "query_id": "Q13",
+    "user_id": "U02",
+    "query": "Wealth management advisor copilot",
+    "expected_filters": {
+      "industry": [
+        "Financial Services > Wealth Management"
+      ],
+      "solution_area": [
+        "Copilots"
+      ]
+    },
+    "relevant": [
+      {
+        "asset_id": "SIA-A032",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A033",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A042",
+        "grade": 1
+      }
+    ],
+    "must_not_return": [],
+    "no_match": false
+  },
+  {
+    "query_id": "Q14",
+    "user_id": "U01",
+    "query": "Hospital patient registration automation",
+    "expected_filters": {
+      "industry": [
+        "Healthcare & Life Sciences > Providers > Hospitals"
+      ]
+    },
+    "relevant": [
+      {
+        "asset_id": "SIA-A022",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A023",
+        "grade": 3
+      }
+    ],
+    "must_not_return": [],
+    "no_match": false
+  },
+  {
+    "query_id": "Q15",
+    "user_id": "U01",
+    "query": "Grocery demand forecasting and fresh waste reduction",
+    "expected_filters": {
+      "industry": [
+        "Retail & CPG > Grocery"
+      ],
+      "solution_area": [
+        "Forecasting"
+      ]
+    },
+    "relevant": [
+      {
+        "asset_id": "SIA-A018",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A019",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A043",
+        "grade": 1
+      }
+    ],
+    "must_not_return": [],
+    "no_match": false
+  },
+  {
+    "query_id": "Q16",
+    "user_id": "U02",
+    "query": "Show me a reference architecture for agentic AI",
+    "expected_filters": {
+      "asset_purpose": [
+        "Reference architecture"
+      ],
+      "solution_area": [
+        "Agentic Workflows"
+      ]
+    },
+    "relevant": [
+      {
+        "asset_id": "SIA-A036",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A042",
+        "grade": 1
+      }
+    ],
+    "must_not_return": [],
+    "no_match": false
+  },
+  {
+    "query_id": "Q17",
+    "user_id": "U03",
+    "query": "Predictive maintenance for mining haul trucks",
+    "expected_filters": {
+      "industry": [
+        "Energy, Resources & Utilities > Mining & Metals"
+      ],
+      "solution_area": [
+        "Predictive Maintenance"
+      ]
+    },
+    "relevant": [
+      {
+        "asset_id": "SIA-A028",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A029",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A045",
+        "grade": 2
+      },
+      {
+        "asset_id": "SIA-A037",
+        "grade": 2
+      },
+      {
+        "asset_id": "SIA-A001",
+        "grade": 1
+      }
+    ],
+    "must_not_return": [],
+    "no_match": false
+  },
+  {
+    "query_id": "Q18",
+    "user_id": "U01",
+    "query": "Public sector tax fraud detection",
+    "expected_filters": {
+      "industry": [
+        "Public Sector > Tax & Revenue"
+      ],
+      "solution_area": [
+        "Fraud Detection"
+      ]
+    },
+    "relevant": [],
+    "must_not_return": [],
+    "no_match": true
+  },
+  {
+    "query_id": "Q19",
+    "user_id": "U02",
+    "query": "Latest manufacturing industry point of view",
+    "expected_filters": {
+      "industry": [
+        "Manufacturing"
+      ],
+      "asset_purpose": [
+        "Point of view"
+      ]
+    },
+    "relevant": [
+      {
+        "asset_id": "SIA-A041",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A039",
+        "grade": 1
+      }
+    ],
+    "must_not_return": [],
+    "no_match": false
+  },
+  {
+    "query_id": "Q20",
+    "user_id": "U01",
+    "query": "Code we can reuse for an insurance claims triage demo",
+    "expected_filters": {
+      "asset_purpose": [
+        "Accelerator"
+      ],
+      "industry": [
+        "Financial Services > Insurance"
+      ]
+    },
+    "relevant": [
+      {
+        "asset_id": "SIA-A013",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A010",
+        "grade": 1
+      },
+      {
+        "asset_id": "SIA-A044",
+        "grade": 1
+      }
+    ],
+    "must_not_return": [],
+    "no_match": false
+  },
+  {
+    "query_id": "Q21",
+    "user_id": "U02",
+    "query": "Everything related to ER-2041",
+    "expected_filters": {
+      "er_number": "ER-2041"
+    },
+    "relevant": [
+      {
+        "asset_id": "SIA-A001",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A006",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A007",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A002",
+        "grade": 2
+      },
+      {
+        "asset_id": "SIA-A003",
+        "grade": 2
+      },
+      {
+        "asset_id": "SIA-A004",
+        "grade": 2
+      },
+      {
+        "asset_id": "SIA-A005",
+        "grade": 1
+      }
+    ],
+    "must_not_return": [],
+    "no_match": false
+  },
+  {
+    "query_id": "Q22",
+    "user_id": "U01",
+    "query": "Connected car data platform pitch for an OEM",
+    "expected_filters": {
+      "industry": [
+        "Manufacturing > Automotive > Connected Vehicles"
+      ],
+      "asset_purpose": [
+        "Pitch"
+      ]
+    },
+    "relevant": [
+      {
+        "asset_id": "SIA-A002",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A001",
+        "grade": 2
+      },
+      {
+        "asset_id": "SIA-A039",
+        "grade": 2
+      },
+      {
+        "asset_id": "SIA-A006",
+        "grade": 2
+      },
+      {
+        "asset_id": "SIA-A007",
+        "grade": 1
+      }
+    ],
+    "must_not_return": [],
+    "no_match": false
+  },
+  {
+    "query_id": "Q23",
+    "user_id": "U04",
+    "query": "Pitch for a Head of Operations on IoT analytics in factories",
+    "expected_filters": {
+      "industry": [
+        "Manufacturing > Industrial Equipment > Smart Factory"
+      ],
+      "persona": [
+        "Head of Operations"
+      ],
+      "solution_area": [
+        "IoT Analytics"
+      ]
+    },
+    "relevant": [
+      {
+        "asset_id": "SIA-A008",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A009",
+        "grade": 2
+      },
+      {
+        "asset_id": "SIA-A037",
+        "grade": 1
+      },
+      {
+        "asset_id": "SIA-A043",
+        "grade": 1
+      }
+    ],
+    "must_not_return": [],
+    "no_match": false
+  },
+  {
+    "query_id": "Q24",
+    "user_id": "U01",
+    "query": "GenAI services overview deck for a CTO intro meeting",
+    "expected_filters": {
+      "asset_purpose": [
+        "Capability overview"
+      ],
+      "persona": [
+        "CTO"
+      ],
+      "solution_area": [
+        "Generative AI"
+      ]
+    },
+    "relevant": [
+      {
+        "asset_id": "SIA-A042",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A043",
+        "grade": 1
+      },
+      {
+        "asset_id": "SIA-A036",
+        "grade": 1
+      }
+    ],
+    "must_not_return": [],
+    "no_match": false
+  },
+  {
+    "query_id": "Q25",
+    "user_id": "U02",
+    "query": "Case studies only: anything on contact centres or claims",
+    "expected_filters": {
+      "asset_purpose": [
+        "Case study"
+      ],
+      "solution_area": [
+        "Contact Center",
+        "Agentic Workflows"
+      ]
+    },
+    "relevant": [
+      {
+        "asset_id": "SIA-A031",
+        "grade": 3
+      },
+      {
+        "asset_id": "SIA-A012",
+        "grade": 3
+      }
+    ],
+    "must_not_return": [],
+    "no_match": false
+  }
+]

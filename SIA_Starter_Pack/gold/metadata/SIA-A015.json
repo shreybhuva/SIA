@@ -1,0 +1,58 @@
+{
+  "asset_id": "SIA-A015",
+  "common": {
+    "asset_id": "SIA-A015",
+    "er_number": "ER-1950",
+    "title": "Case Study: Aurum Bank Doubles Cross-Sell Conversion",
+    "asset_type": "pdf",
+    "file_name": "Aurum_CS_2024.pdf",
+    "location": "drives/INDIA/Presales/BFSI/Case studies/Aurum_CS_2024.pdf",
+    "local_path": "corpus/drives/INDIA/Presales/BFSI/Case studies/Aurum_CS_2024.pdf",
+    "owner": "india-presales@company.example",
+    "region": "India",
+    "language": "en",
+    "created_date": "2024-11-04",
+    "updated_date": "2024-11-04",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Financial Services > Banking > Retail Banking"
+    ],
+    "solution_area": [
+      "Customer 360",
+      "Personalisation",
+      "Recommendation Systems"
+    ],
+    "persona": [
+      "CDO",
+      "Head of Customer Experience"
+    ],
+    "asset_purpose": "Case study",
+    "customer": "Aurum Bank",
+    "business_problem": "28 million customers with product data spread across 11 systems",
+    "outcomes": [
+      "Cross-sell conversion up 2.1x",
+      "Campaign cost down 27%",
+      "Products per customer from 1.4 to 1.9 in 12 months"
+    ],
+    "technology": [
+      "Spark",
+      "BigQuery",
+      "Python",
+      "Salesforce"
+    ]
+  },
+  "asset_specific": {
+    "page_count": 2,
+    "scanned": false,
+    "language": "en"
+  }
+}

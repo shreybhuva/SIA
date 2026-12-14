@@ -1,0 +1,58 @@
+{
+  "asset_id": "SIA-A017",
+  "common": {
+    "asset_id": "SIA-A017",
+    "er_number": "ER-2210",
+    "title": "Internal Case Study: KYC Onboarding at Meridian Federal Bank",
+    "asset_type": "pdf",
+    "file_name": "Meridian_KYC_internal_case_study.pdf",
+    "location": "drives/APAC/Deals/Restricted/ER-2210 Meridian/close-out/Meridian_KYC_internal_case_study.pdf",
+    "local_path": "corpus/drives/APAC/Deals/Restricted/ER-2210 Meridian/close-out/Meridian_KYC_internal_case_study.pdf",
+    "owner": "apac-presales@company.example",
+    "region": "APAC",
+    "language": "en",
+    "created_date": "2025-10-01",
+    "updated_date": "2025-10-01",
+    "access_level": "client_confidential",
+    "allowed_groups": [
+      "deal-team-ER-2210"
+    ],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Financial Services > Banking > Retail Banking"
+    ],
+    "solution_area": [
+      "Document Intelligence",
+      "Identity & Access"
+    ],
+    "persona": [
+      "Head of Operations",
+      "CISO"
+    ],
+    "asset_purpose": "Case study",
+    "customer": "Meridian Federal Bank",
+    "business_problem": "Account onboarding took 6 days on average",
+    "outcomes": [
+      "Onboarding time cut from 6 days to 9 hours",
+      "Manual effort down 70%",
+      "Zero repeat audit findings"
+    ],
+    "technology": [
+      "Python",
+      "Vertex AI",
+      "Java"
+    ]
+  },
+  "asset_specific": {
+    "page_count": 2,
+    "scanned": false,
+    "language": "en"
+  }
+}

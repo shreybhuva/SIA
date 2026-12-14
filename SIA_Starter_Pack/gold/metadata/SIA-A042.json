@@ -1,0 +1,51 @@
+{
+  "asset_id": "SIA-A042",
+  "common": {
+    "asset_id": "SIA-A042",
+    "er_number": null,
+    "title": "Generative AI Services Overview",
+    "asset_type": "deck",
+    "file_name": "GenAI Services Overview 2025.pptx",
+    "location": "drives/AMER/Global CoE/Capability Decks/GenAI Services Overview 2025.pptx",
+    "local_path": "corpus/drives/AMER/Global CoE/Capability Decks/GenAI Services Overview 2025.pptx",
+    "owner": "global-coe@company.example",
+    "region": "Global",
+    "language": "en",
+    "created_date": "2025-01-08",
+    "updated_date": "2025-08-30",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Cross-Industry"
+    ],
+    "solution_area": [
+      "Agentic Workflows",
+      "Copilots",
+      "Document Intelligence",
+      "Conversational AI"
+    ],
+    "persona": [
+      "CTO",
+      "CIO"
+    ],
+    "asset_purpose": "Capability overview",
+    "customer": null,
+    "business_problem": "Introduces the company's generative AI services to CTO and CIO audiences.",
+    "outcomes": [],
+    "technology": []
+  },
+  "asset_specific": {
+    "slide_count": 6,
+    "has_speaker_notes": true,
+    "version": "v1",
+    "language": "en"
+  }
+}

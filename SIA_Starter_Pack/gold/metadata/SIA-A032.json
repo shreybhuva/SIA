@@ -1,0 +1,54 @@
+{
+  "asset_id": "SIA-A032",
+  "common": {
+    "asset_id": "SIA-A032",
+    "er_number": "ER-2001",
+    "title": "Advisor Copilot — Lindqvist Private Bank",
+    "asset_type": "deck",
+    "file_name": "Lindqvist advisor copilot.pptx",
+    "location": "drives/EMEA/Sales Enablement/Industries/Financial Services/Wealth/2025/Lindqvist advisor copilot.pptx",
+    "local_path": "corpus/drives/EMEA/Sales Enablement/Industries/Financial Services/Wealth/2025/Lindqvist advisor copilot.pptx",
+    "owner": "emea-presales@company.example",
+    "region": "EMEA",
+    "language": "en",
+    "created_date": "2025-02-03",
+    "updated_date": "2025-02-28",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Financial Services > Wealth Management"
+    ],
+    "solution_area": [
+      "Copilots"
+    ],
+    "persona": [
+      "Line-of-Business Owner"
+    ],
+    "asset_purpose": "Pitch",
+    "customer": "Lindqvist Private Bank",
+    "business_problem": "Advisors spent 40% of their time preparing portfolio reviews",
+    "outcomes": [
+      "Review preparation time down 55%",
+      "Capacity for 25 more clients per advisor"
+    ],
+    "technology": [
+      "Python",
+      "LLM APIs",
+      "Salesforce"
+    ]
+  },
+  "asset_specific": {
+    "slide_count": 8,
+    "has_speaker_notes": true,
+    "version": "v1",
+    "language": "en"
+  }
+}

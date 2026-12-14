@@ -1,0 +1,55 @@
+{
+  "asset_id": "SIA-A026",
+  "common": {
+    "asset_id": "SIA-A026",
+    "er_number": "ER-2172",
+    "title": "EV Battery Health Analytics — Sora Mobility",
+    "asset_type": "deck",
+    "file_name": "Sora battery analytics.pptx",
+    "location": "drives/APAC/Sales/Decks/Automotive/2025/Sora/Sora battery analytics.pptx",
+    "local_path": "corpus/drives/APAC/Sales/Decks/Automotive/2025/Sora/Sora battery analytics.pptx",
+    "owner": "apac-presales@company.example",
+    "region": "APAC",
+    "language": "en",
+    "created_date": "2025-02-24",
+    "updated_date": "2025-03-30",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Manufacturing > Automotive > Electric Vehicles"
+    ],
+    "solution_area": [
+      "Predictive Maintenance",
+      "IoT Analytics"
+    ],
+    "persona": [
+      "CTO"
+    ],
+    "asset_purpose": "Pitch",
+    "customer": "Sora Mobility",
+    "business_problem": "Battery degradation drove rising warranty reserves",
+    "outcomes": [
+      "State-of-health prediction error below 3%",
+      "Warranty reserve reduced by 11%"
+    ],
+    "technology": [
+      "Python",
+      "Spark",
+      "Vertex AI"
+    ]
+  },
+  "asset_specific": {
+    "slide_count": 8,
+    "has_speaker_notes": true,
+    "version": "v1",
+    "language": "en"
+  }
+}

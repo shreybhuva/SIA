@@ -1,0 +1,59 @@
+{
+  "asset_id": "SIA-A006",
+  "common": {
+    "asset_id": "SIA-A006",
+    "er_number": "ER-2041",
+    "title": "Case Study: Predictive Maintenance for a Leading European Car Maker",
+    "asset_type": "pdf",
+    "file_name": "Case Study - Connected Vehicle PdM.pdf",
+    "location": "drives/EMEA/Sales Enablement/Industries/Manufacturing/Automotive/Case Studies/Case Study - Connected Vehicle PdM.pdf",
+    "local_path": "corpus/drives/EMEA/Sales Enablement/Industries/Manufacturing/Automotive/Case Studies/Case Study - Connected Vehicle PdM.pdf",
+    "owner": "emea-presales@company.example",
+    "region": "EMEA",
+    "language": "en",
+    "created_date": "2025-09-30",
+    "updated_date": "2025-10-06",
+    "access_level": "internal",
+    "allowed_groups": [],
+    "status": "current",
+    "superseded_by": null,
+    "variant_of": null,
+    "duplicate_of": null,
+    "translation_of": null,
+    "supersedes": null
+  },
+  "business_context": {
+    "industry": [
+      "Manufacturing > Automotive > Connected Vehicles"
+    ],
+    "solution_area": [
+      "IoT Analytics",
+      "Predictive Maintenance"
+    ],
+    "persona": [
+      "CIO",
+      "Head of Operations"
+    ],
+    "asset_purpose": "Case study",
+    "customer": "Confidential",
+    "business_problem": "Telemetry from 1.2 million connected vehicles landed in four siloed regional data stores",
+    "outcomes": [
+      "23% fewer roadside breakdowns in the 40,000-vehicle pilot fleet",
+      "EUR 14M annual warranty cost avoided (projected at full rollout)",
+      "Average fault detection lead time of 21 days before failure"
+    ],
+    "technology": [
+      "Kafka",
+      "Python",
+      "FastAPI",
+      "React",
+      "PostgreSQL",
+      "Vertex AI"
+    ]
+  },
+  "asset_specific": {
+    "page_count": 2,
+    "scanned": false,
+    "language": "en"
+  }
+}
