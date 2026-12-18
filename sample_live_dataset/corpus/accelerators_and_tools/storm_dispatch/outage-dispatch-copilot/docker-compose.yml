@@ -1,0 +1,21 @@
+version: "3.9"
+services:
+  timescaledb:
+    image: timescale/timescaledb:latest-pg16
+    ports:
+      - "5432:5432"
+  redpanda:
+    image: redpandadata/redpanda:v24.1.1
+    ports:
+      - "9092:9092"
+  forecast-api:
+    build: ./ml-forecaster
+    ports:
+      - "8000:8000"
+    depends_on:
+      - timescaledb
+      - redpanda
+  dispatch-ui:
+    build: ./dispatch-ui
+    ports:
+      - "5173:80"

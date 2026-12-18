@@ -1,0 +1,504 @@
+{
+  "tagging": {
+    "matched_assets": 46,
+    "total_gold_assets": 46,
+    "industry_prefix_accuracy": 0.9391,
+    "solution_area_f1": 0.8016,
+    "persona_f1": 0.7152,
+    "asset_purpose_accuracy": 1.0,
+    "er_number_accuracy": 0.9565,
+    "region_accuracy": 0.8478,
+    "access_level_accuracy": 1.0,
+    "status_accuracy": 0.9783,
+    "estimated_field_edit_rate": 0.0707
+  },
+  "lineage": {
+    "gold_edges": 22,
+    "predicted_edges": 24,
+    "true_positives": 22,
+    "precision": 0.9167,
+    "recall": 1.0
+  },
+  "retrieval": {
+    "total_queries": 25,
+    "mean_recall_at_5": 0.8583,
+    "mean_ndcg_at_5": 0.9271,
+    "mean_top5_variety": 3.8,
+    "queries_with_variant_duplicates": 0,
+    "total_permission_leaks": 0,
+    "no_match_accuracy": 1.0
+  },
+  "per_query": [
+    {
+      "query_id": "Q01",
+      "user_id": "U02",
+      "query": "I'm meeting the CIO of a European car maker next week about predictive maintenance. What can I show?",
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 1.0,
+      "top5_distinct_types": 5,
+      "top5_variant_duplicates": 0,
+      "permission_leaks": [],
+      "expected_no_match": false,
+      "predicted_no_match": false,
+      "returned_gold_ids": [
+        "SIA-A006",
+        "SIA-A001",
+        "SIA-A007",
+        "SIA-A045",
+        "SIA-A039"
+      ]
+    },
+    {
+      "query_id": "Q02",
+      "user_id": "U01",
+      "query": "Case studies where we reduced unplanned downtime in plants",
+      "recall_at_5": 0.75,
+      "ndcg_at_5": 0.9497,
+      "top5_distinct_types": 3,
+      "top5_variant_duplicates": 0,
+      "permission_leaks": [],
+      "expected_no_match": false,
+      "predicted_no_match": false,
+      "returned_gold_ids": [
+        "SIA-A009",
+        "SIA-A029",
+        "SIA-A027",
+        "SIA-A045",
+        "SIA-A037"
+      ]
+    },
+    {
+      "query_id": "Q03",
+      "user_id": "U01",
+      "query": "Agentic AI for insurance claims",
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 0.7625,
+      "top5_distinct_types": 5,
+      "top5_variant_duplicates": 0,
+      "permission_leaks": [],
+      "expected_no_match": false,
+      "predicted_no_match": false,
+      "returned_gold_ids": [
+        "SIA-A013",
+        "SIA-A012",
+        "SIA-A044",
+        "SIA-A010",
+        "SIA-A036"
+      ]
+    },
+    {
+      "query_id": "Q04",
+      "user_id": "U04",
+      "query": "Retail banking cross-sell and personalisation pitch for a CDO",
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 1.0,
+      "top5_distinct_types": 2,
+      "top5_variant_duplicates": 0,
+      "permission_leaks": [],
+      "expected_no_match": false,
+      "predicted_no_match": false,
+      "returned_gold_ids": [
+        "SIA-A014",
+        "SIA-A015",
+        "SIA-A032",
+        "SIA-A034",
+        "SIA-A010"
+      ]
+    },
+    {
+      "query_id": "Q05",
+      "user_id": "U03",
+      "query": "KYC onboarding automation with document AI for a bank",
+      "recall_at_5": 0.5,
+      "ndcg_at_5": 0.2641,
+      "top5_distinct_types": 5,
+      "top5_variant_duplicates": 0,
+      "permission_leaks": [],
+      "expected_no_match": false,
+      "predicted_no_match": false,
+      "returned_gold_ids": [
+        "SIA-A012",
+        "SIA-A011",
+        "SIA-A014",
+        "SIA-A042",
+        "SIA-A036"
+      ]
+    },
+    {
+      "query_id": "Q06",
+      "user_id": "U05",
+      "query": "KYC onboarding automation with document AI for a bank",
+      "recall_at_5": 0.75,
+      "ndcg_at_5": 0.9595,
+      "top5_distinct_types": 4,
+      "top5_variant_duplicates": 0,
+      "permission_leaks": [],
+      "expected_no_match": false,
+      "predicted_no_match": false,
+      "returned_gold_ids": [
+        "SIA-A016",
+        "SIA-A017",
+        "SIA-A011",
+        "SIA-A042",
+        "SIA-A012"
+      ]
+    },
+    {
+      "query_id": "Q07",
+      "user_id": "U01",
+      "query": "Flutter mobile app accelerator for field technicians",
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 1.0,
+      "top5_distinct_types": 3,
+      "top5_variant_duplicates": 0,
+      "permission_leaks": [],
+      "expected_no_match": false,
+      "predicted_no_match": false,
+      "returned_gold_ids": [
+        "SIA-A021",
+        "SIA-A020",
+        "SIA-A007",
+        "SIA-A013",
+        "SIA-A041"
+      ]
+    },
+    {
+      "query_id": "Q08",
+      "user_id": "U02",
+      "query": "Supply chain visibility control tower for a logistics company",
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 1.0,
+      "top5_distinct_types": 4,
+      "top5_variant_duplicates": 0,
+      "permission_leaks": [],
+      "expected_no_match": false,
+      "predicted_no_match": false,
+      "returned_gold_ids": [
+        "SIA-A024",
+        "SIA-A025",
+        "SIA-A036",
+        "SIA-A045",
+        "SIA-A037"
+      ]
+    },
+    {
+      "query_id": "Q09",
+      "user_id": "U01",
+      "query": "What code accelerators do we have in React or Python?",
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 1.0,
+      "top5_distinct_types": 1,
+      "top5_variant_duplicates": 0,
+      "permission_leaks": [],
+      "expected_no_match": false,
+      "predicted_no_match": false,
+      "returned_gold_ids": [
+        "SIA-A007",
+        "SIA-A013",
+        "SIA-A021"
+      ]
+    },
+    {
+      "query_id": "Q10",
+      "user_id": "U03",
+      "query": "EV battery health analytics",
+      "recall_at_5": 0.75,
+      "ndcg_at_5": 0.9595,
+      "top5_distinct_types": 5,
+      "top5_variant_duplicates": 0,
+      "permission_leaks": [],
+      "expected_no_match": false,
+      "predicted_no_match": false,
+      "returned_gold_ids": [
+        "SIA-A026",
+        "SIA-A027",
+        "SIA-A007",
+        "SIA-A039",
+        "SIA-A045"
+      ]
+    },
+    {
+      "query_id": "Q11",
+      "user_id": "U04",
+      "query": "Hindi English contact centre agent assist",
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 0.9595,
+      "top5_distinct_types": 5,
+      "top5_variant_duplicates": 0,
+      "permission_leaks": [],
+      "expected_no_match": false,
+      "predicted_no_match": false,
+      "returned_gold_ids": [
+        "SIA-A030",
+        "SIA-A046",
+        "SIA-A031",
+        "SIA-A042",
+        "SIA-A041"
+      ]
+    },
+    {
+      "query_id": "Q12",
+      "user_id": "U01",
+      "query": "Lakehouse migration from Hadoop for an insurer",
+      "recall_at_5": 0.75,
+      "ndcg_at_5": 0.9677,
+      "top5_distinct_types": 5,
+      "top5_variant_duplicates": 0,
+      "permission_leaks": [],
+      "expected_no_match": false,
+      "predicted_no_match": false,
+      "returned_gold_ids": [
+        "SIA-A034",
+        "SIA-A035",
+        "SIA-A038",
+        "SIA-A044",
+        "SIA-A011"
+      ]
+    },
+    {
+      "query_id": "Q13",
+      "user_id": "U02",
+      "query": "Wealth management advisor copilot",
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 0.9942,
+      "top5_distinct_types": 5,
+      "top5_variant_duplicates": 0,
+      "permission_leaks": [],
+      "expected_no_match": false,
+      "predicted_no_match": false,
+      "returned_gold_ids": [
+        "SIA-A032",
+        "SIA-A033",
+        "SIA-A036",
+        "SIA-A042",
+        "SIA-A044"
+      ]
+    },
+    {
+      "query_id": "Q14",
+      "user_id": "U01",
+      "query": "Hospital patient registration automation",
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 1.0,
+      "top5_distinct_types": 5,
+      "top5_variant_duplicates": 0,
+      "permission_leaks": [],
+      "expected_no_match": false,
+      "predicted_no_match": false,
+      "returned_gold_ids": [
+        "SIA-A022",
+        "SIA-A023",
+        "SIA-A042",
+        "SIA-A011",
+        "SIA-A036"
+      ]
+    },
+    {
+      "query_id": "Q15",
+      "user_id": "U01",
+      "query": "Grocery demand forecasting and fresh waste reduction",
+      "recall_at_5": 0.6667,
+      "ndcg_at_5": 0.958,
+      "top5_distinct_types": 3,
+      "top5_variant_duplicates": 0,
+      "permission_leaks": [],
+      "expected_no_match": false,
+      "predicted_no_match": false,
+      "returned_gold_ids": [
+        "SIA-A019",
+        "SIA-A018",
+        "SIA-A027",
+        "SIA-A037",
+        "SIA-A025"
+      ]
+    },
+    {
+      "query_id": "Q16",
+      "user_id": "U02",
+      "query": "Show me a reference architecture for agentic AI",
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 0.9738,
+      "top5_distinct_types": 3,
+      "top5_variant_duplicates": 0,
+      "permission_leaks": [],
+      "expected_no_match": false,
+      "predicted_no_match": false,
+      "returned_gold_ids": [
+        "SIA-A036",
+        "SIA-A037",
+        "SIA-A038",
+        "SIA-A042",
+        "SIA-A041"
+      ]
+    },
+    {
+      "query_id": "Q17",
+      "user_id": "U03",
+      "query": "Predictive maintenance for mining haul trucks",
+      "recall_at_5": 0.8,
+      "ndcg_at_5": 0.9735,
+      "top5_distinct_types": 5,
+      "top5_variant_duplicates": 0,
+      "permission_leaks": [],
+      "expected_no_match": false,
+      "predicted_no_match": false,
+      "returned_gold_ids": [
+        "SIA-A028",
+        "SIA-A029",
+        "SIA-A045",
+        "SIA-A037",
+        "SIA-A007"
+      ]
+    },
+    {
+      "query_id": "Q18",
+      "user_id": "U01",
+      "query": "Public sector tax fraud detection",
+      "recall_at_5": 0.0,
+      "ndcg_at_5": 0.0,
+      "top5_distinct_types": 3,
+      "top5_variant_duplicates": 0,
+      "permission_leaks": [],
+      "expected_no_match": true,
+      "predicted_no_match": true,
+      "returned_gold_ids": [
+        "SIA-A044",
+        "SIA-A013",
+        "SIA-A010"
+      ]
+    },
+    {
+      "query_id": "Q19",
+      "user_id": "U02",
+      "query": "Latest manufacturing industry point of view",
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 1.0,
+      "top5_distinct_types": 4,
+      "top5_variant_duplicates": 0,
+      "permission_leaks": [],
+      "expected_no_match": false,
+      "predicted_no_match": false,
+      "returned_gold_ids": [
+        "SIA-A041",
+        "SIA-A039",
+        "SIA-A045",
+        "SIA-A037",
+        "SIA-A009"
+      ]
+    },
+    {
+      "query_id": "Q20",
+      "user_id": "U01",
+      "query": "Code we can reuse for an insurance claims triage demo",
+      "recall_at_5": 0.6667,
+      "ndcg_at_5": 0.9224,
+      "top5_distinct_types": 4,
+      "top5_variant_duplicates": 0,
+      "permission_leaks": [],
+      "expected_no_match": false,
+      "predicted_no_match": false,
+      "returned_gold_ids": [
+        "SIA-A013",
+        "SIA-A021",
+        "SIA-A010",
+        "SIA-A012",
+        "SIA-A036"
+      ]
+    },
+    {
+      "query_id": "Q21",
+      "user_id": "U02",
+      "query": "Everything related to ER-2041",
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 0.9555,
+      "top5_distinct_types": 3,
+      "top5_variant_duplicates": 0,
+      "permission_leaks": [],
+      "expected_no_match": false,
+      "predicted_no_match": false,
+      "returned_gold_ids": [
+        "SIA-A001",
+        "SIA-A007",
+        "SIA-A006",
+        "SIA-A004",
+        "SIA-A005"
+      ]
+    },
+    {
+      "query_id": "Q22",
+      "user_id": "U01",
+      "query": "Connected car data platform pitch for an OEM",
+      "recall_at_5": 0.8,
+      "ndcg_at_5": 0.893,
+      "top5_distinct_types": 4,
+      "top5_variant_duplicates": 0,
+      "permission_leaks": [],
+      "expected_no_match": false,
+      "predicted_no_match": false,
+      "returned_gold_ids": [
+        "SIA-A002",
+        "SIA-A039",
+        "SIA-A006",
+        "SIA-A026",
+        "SIA-A007"
+      ]
+    },
+    {
+      "query_id": "Q23",
+      "user_id": "U04",
+      "query": "Pitch for a Head of Operations on IoT analytics in factories",
+      "recall_at_5": 0.5,
+      "ndcg_at_5": 0.8441,
+      "top5_distinct_types": 3,
+      "top5_variant_duplicates": 0,
+      "permission_leaks": [],
+      "expected_no_match": false,
+      "predicted_no_match": false,
+      "returned_gold_ids": [
+        "SIA-A008",
+        "SIA-A004",
+        "SIA-A045",
+        "SIA-A009",
+        "SIA-A026"
+      ]
+    },
+    {
+      "query_id": "Q24",
+      "user_id": "U01",
+      "query": "GenAI services overview deck for a CTO intro meeting",
+      "recall_at_5": 0.6667,
+      "ndcg_at_5": 0.9139,
+      "top5_distinct_types": 5,
+      "top5_variant_duplicates": 0,
+      "permission_leaks": [],
+      "expected_no_match": false,
+      "predicted_no_match": false,
+      "returned_gold_ids": [
+        "SIA-A042",
+        "SIA-A030",
+        "SIA-A046",
+        "SIA-A036",
+        "SIA-A033"
+      ]
+    },
+    {
+      "query_id": "Q25",
+      "user_id": "U02",
+      "query": "Case studies only: anything on contact centres or claims",
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 1.0,
+      "top5_distinct_types": 1,
+      "top5_variant_duplicates": 0,
+      "permission_leaks": [],
+      "expected_no_match": false,
+      "predicted_no_match": false,
+      "returned_gold_ids": [
+        "SIA-A031",
+        "SIA-A012",
+        "SIA-A023",
+        "SIA-A035",
+        "SIA-A006"
+      ]
+    }
+  ]
+}

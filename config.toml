@@ -1,0 +1,68 @@
+# ==============================================================================
+# Sales Intelligence Agents (SIA) — Central Configuration
+# ==============================================================================
+# Edit this file to switch models, providers, thresholds, token caps, or paths
+# without touching any Python source files.
+#
+# Secret API keys belong in `.env` (gitignored) or environment variables:
+#   OPENROUTER_API_KEY="sk-or-..."
+#   OPENAI_API_KEY="sk-..."          # only needed if llm.provider = "openai"
+#
+# Override precedence (highest to lowest):
+#   1. CLI flags / explicit Python overrides
+#   2. Environment variables & `.env`
+#   3. This `config.toml` (or custom file via SIA_CONFIG_FILE)
+# ==============================================================================
+
+[paths]
+data_dir = "data"
+# db_path = "data/sia.db"
+# reference_users_path = "SIA_Starter_Pack/reference/users.csv"
+# reference_access_rules_path = "SIA_Starter_Pack/reference/access_rules.txt"
+
+[llm]
+provider = "openrouter"                              # "openrouter" | "openai" | "mock"
+paid_model = false                                   # Safety guardrail: blocks non-`:free` models unless true
+openrouter_base_url = "https://openrouter.ai/api/v1"
+openrouter_app_name = "Sales-Intelligence-Agents"
+openrouter_site_url = "https://localhost"
+openai_base_url = "https://api.openai.com/v1"
+
+[models]
+chat_model = "nvidia/nemotron-3.5-super-vl:free"
+chat_fallback_models = [
+  "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "openrouter/free",
+]
+vision_model = "nvidia/nemotron-3.5-super-vl:free"
+vision_fallback_models = [
+  "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "openrouter/free",
+]
+embed_model = "nvidia/nemotron-3.5-embed-8b:free"
+rerank_model = "nvidia/nemotron-3.5-rerank-8b:free"
+
+[costs]
+# Reference USD per 1M tokens for Scale & Cost projections when running :free models
+est_prompt_usd_per_1m = 0.15
+est_completion_usd_per_1m = 0.60
+
+[agents]
+request_timeout_s = 60.0
+max_retries = 3
+code_agent_max_steps = 3
+deck_agent_max_steps = 2
+embed_batch_size = 16
+
+[extraction]
+compact_max_chars = 14000
+repo_seed_max_chars = 12000
+scanned_chars_per_page_threshold = 50.0
+pdf_render_max_pages = 5
+
+[retrieval]
+low_confidence_threshold = 0.75
+no_match_threshold = 0.35
+candidate_pool_limit = 25
+default_top_k = 5
+rrf_k = 60

@@ -1,2 +1,5 @@
-def main() -> None:
-    print("Hello from sia!")
+"""Sales Intelligence Agents (SIA) core package."""
+
+from sia.cli import main
+
+__all__ = ["main"]

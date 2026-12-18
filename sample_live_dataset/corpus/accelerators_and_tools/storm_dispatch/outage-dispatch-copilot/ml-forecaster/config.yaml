@@ -1,0 +1,6 @@
+engagement_ref: "ER-3104"
+customer_domain: "nordgrid.example"
+region: "EMEA"
+telemetry_topic: "grid.substation.faults.v1"
+weather_api: "https://weather.nordic-met.example/v2/storm-cells"
+dispatch_webhook: "https://dispatch.nordgrid.example/webhooks/crew"

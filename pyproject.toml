@@ -1,17 +1,41 @@
 [project]
 name = "sia"
 version = "0.1.0"
-description = "Add your description here"
+description = "Sales Intelligence Agents (SIA): AI Ingestion & Discovery Copilots over a shared SQLite + FTS5 + vector store"
 readme = "README.md"
 authors = [
     { name = "shreybhuva", email = "shreybhuva@proton.me" }
 ]
 requires-python = ">=3.15"
-dependencies = []
+dependencies = [
+    "httpx>=0.29.0",
+    "numpy>=2.5.5",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "pypdf>=7.4.0",
+    "python-pptx>=1.0.2",
+    "streamlit>=1.68.0",
+]
 
 [project.scripts]
-sia = "sia:main"
+sia = "sia.cli:main"
 
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

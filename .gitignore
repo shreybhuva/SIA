@@ -5,6 +5,16 @@ build/
 dist/
 wheels/
 *.egg-info
+.pytest_cache/
+.ruff_cache/
 
-# Virtual environments
+# Virtual environments & secrets
 .venv
+.env
+.env.*
+
+# Runtime local store & eval outputs
+data/
+*.db
+*.sqlite
+*.sqlite3
